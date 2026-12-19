@@ -1,0 +1,264 @@
+
+.analytics-section {
+  margin: 45px 0;
+  color: var(--text-primary, #f5f5f5);
+}
+
+.analytics-heading {
+  margin-bottom: 24px;
+}
+
+.analytics-eyebrow {
+  color: #8b9cff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.analytics-heading h2 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.analytics-heading p,
+.analytics-panel > p {
+  color: #9299a8;
+  line-height: 1.6;
+}
+
+.analytics-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  border: 1px solid #343b4b;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.analytics-toolbar div,
+.analytics-toolbar button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.analytics-toolbar button {
+  background: #6979ee;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  cursor: pointer;
+}
+
+.analytics-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.analytics-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.analytics-card,
+.analytics-panel {
+  background: var(--card-bg, #171d2a);
+  border: 1px solid #343b4b;
+  border-radius: 13px;
+  padding: 20px;
+}
+
+.analytics-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.analytics-card-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #252e48;
+  color: #9ba9ff;
+  border-radius: 10px;
+}
+
+.analytics-card > span {
+  font-size: 13px;
+  color: #aab1c0;
+}
+
+.analytics-card > strong {
+  font-size: 25px;
+  overflow-wrap: anywhere;
+}
+
+.analytics-card small,
+.analytics-workloads td small {
+  color: #9299a8;
+  font-size: 11px;
+}
+
+.analytics-positive {
+  color: #36c98b !important;
+}
+
+.analytics-negative {
+  color: #f08c8c !important;
+}
+
+.analytics-panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.analytics-panel h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.analytics-panel > p {
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.analytics-comparison,
+.analytics-providers {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.analytics-compare-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.analytics-compare-label span {
+  color: #b3bac8;
+}
+
+.analytics-track {
+  height: 10px;
+  background: #303747;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.analytics-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.analytics-current {
+  background: #7d8aff;
+}
+
+.analytics-optimized {
+  background: #35c995;
+}
+
+.analytics-provider-fill {
+  background: #a18bff;
+}
+
+.analytics-table-wrap {
+  overflow-x: auto;
+}
+
+.analytics-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+  font-size: 12px;
+}
+
+.analytics-table-wrap th,
+.analytics-table-wrap td {
+  padding: 13px 12px;
+  text-align: left;
+  border-bottom: 1px solid #343b4b;
+}
+
+.analytics-table-wrap th {
+  color: #aab1c0;
+}
+
+.analytics-table-wrap td small {
+  display: block;
+  margin-top: 5px;
+}
+
+.analytics-disclaimer,
+.analytics-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 10px;
+  background: #282619;
+  border: 1px solid #665a32;
+  margin-top: 18px;
+}
+
+.analytics-disclaimer p {
+  margin: 0;
+  color: #d3cba9;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.analytics-error {
+  background: #321f25;
+  border-color: #82434b;
+  color: #ffaaaa;
+}
+
+.analytics-empty {
+  text-align: center;
+  padding: 40px 20px;
+  border: 1px dashed #495166;
+  border-radius: 12px;
+  color: #aab1c0;
+}
+
+.analytics-empty h3 {
+  color: white;
+}
+
+@media (max-width: 850px) {
+  .analytics-kpis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .analytics-panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .analytics-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .analytics-heading h2 {
+    font-size: 23px;
+  }
+}
