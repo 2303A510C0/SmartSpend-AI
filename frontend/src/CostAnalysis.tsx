@@ -1,4 +1,5 @@
 
+import { API_BASE } from "./api";
 import OptimizationEngine from "./OptimizationEngine";
 import { useState } from "react";
 import ModelRecommendations from "./ModelRecommendations";
@@ -81,7 +82,7 @@ type Props = {
   workloads: WorkloadForAnalysis[];
 };
 
-const API_BASE = "http://127.0.0.1:5000";
+
 
 const money = (value: number) =>
   new Intl.NumberFormat("en-US", {

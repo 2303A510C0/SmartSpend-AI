@@ -1,4 +1,4 @@
-
+import { API_BASE } from "./api";
 import { useState } from "react";
 import {
   AlertCircle,
@@ -78,7 +78,7 @@ type Props = {
   workloads: Workload[];
 };
 
-const API_BASE = "http://127.0.0.1:5000";
+ 
 
 const money = (value: number) =>
   new Intl.NumberFormat("en-US", {

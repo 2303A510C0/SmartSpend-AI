@@ -1,4 +1,5 @@
 
+import { API_BASE } from "./api";
 import { useEffect, useState } from "react";
 import {
   AlertCircle,
@@ -71,7 +72,7 @@ type ApiResult = {
   error?: string;
 };
 
-const API = "http://127.0.0.1:5000";
+
 
 const money = (value: number) =>
   new Intl.NumberFormat("en-US", {
@@ -95,7 +96,7 @@ export default function ModelRecommendations({ workloads }: Props) {
       setResult(null);
 
       try {
-        const response = await fetch(`${API}/api/recommendations`, {
+        const response = await fetch(`${API_BASE}/api/recommendations`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json"

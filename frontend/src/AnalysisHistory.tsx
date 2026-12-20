@@ -1,4 +1,5 @@
 
+import { API_BASE } from "./api";
 import { useCallback, useEffect, useState } from "react";
 import {
   Database,
@@ -11,7 +12,6 @@ import {
 } from "lucide-react";
 import "./AnalysisHistory.css";
 
-const API_BASE = "http://127.0.0.1:5000";
 
 type HistoryRecord = {
   id: number;

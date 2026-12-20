@@ -1,4 +1,4 @@
-
+import { API_BASE } from "./api";
 import AnalysisHistory from "./AnalysisHistory";
 import AnalyticsDashboard from "./AnalyticsDashboard";
 import WorkloadIntake, { type IntakeWorkload } from "./WorkloadIntake";
@@ -159,7 +159,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/api/health"
+        `${API_BASE}/api/health`
       );
 
       if (!response.ok) {

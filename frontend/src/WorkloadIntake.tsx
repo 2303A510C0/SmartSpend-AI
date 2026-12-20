@@ -1,4 +1,4 @@
-
+import { API_BASE } from "./api";
 import { useState } from "react";
 import {
   AlertCircle,
@@ -59,7 +59,6 @@ type Props = {
   onAddWorkload: (workload: IntakeWorkload) => void;
 };
 
-const API = "http://127.0.0.1:5000";
 
 const providers: Provider[] = [
   "OpenAI",
@@ -122,7 +121,7 @@ export default function WorkloadIntake({ onAddWorkload }: Props) {
     setLoading(true);
 
     try {
-      const response = await fetch(`${API}/api/intake/parse`, {
+      const response = await fetch(`${API_BASE}/api/intake/parse`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

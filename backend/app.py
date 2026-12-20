@@ -76,8 +76,13 @@ def save_analysis(result: dict[str, Any]) -> int:
 
 # Create database and table automatically when backend starts.
 init_database()
+
 CATALOG_CHECKED_DATE = "2026-12-19"
-CORS(app, resources={r"/api/*": {"origins": ["http://localhost:5173", "http://127.0.0.1:5173"]}})
+
+# Allow frontend requests during deployment.
+CORS(app, resources={r"/api/*": {"origins": "*"}})
+
+
 
 # Prices are USD per 1 million text tokens. These are curated reference rates,
 # not a live billing feed. Review the provider links before making purchasing decisions.
